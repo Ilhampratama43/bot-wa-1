@@ -1,0 +1,2 @@
+// fitur tambahan DAEMON-OS (rpg/learnskill)
+module.exports = require('../../lib/adapter/e9.js').plugin("rpg/learnskill", {"command":["learnskill"],"category":"rpg","desc":"Fitur learnskill","usage":".learnskill"})

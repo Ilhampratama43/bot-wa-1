@@ -1,0 +1,2 @@
+// fitur tambahan DAEMON-OS (mobilelegends/ml-emblem)
+module.exports = require('../../lib/adapter/e9.js').plugin("mobilelegends/ml-emblem", {"command":["ml-emblem"],"category":"game","desc":"Fitur ml-emblem","usage":".ml-emblem"})

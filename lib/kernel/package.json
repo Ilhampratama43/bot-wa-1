@@ -1,0 +1,5 @@
+{
+  "name": "daemonos-kernel",
+  "private": true,
+  "type": "module"
+}

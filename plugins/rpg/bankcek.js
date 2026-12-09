@@ -1,0 +1,2 @@
+// fitur tambahan DAEMON-OS (rpg/bankcek)
+module.exports = require('../../lib/adapter/e9.js').plugin("rpg/bankcek", {"command":["bankcek"],"category":"rpg","desc":"Fitur bankcek","usage":".bankcek","group":true})
